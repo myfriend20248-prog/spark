@@ -35,8 +35,8 @@ Your tabs in a column, the page in front of you, and nothing else in the way.
 
 ## Install
 
-1. Download **Spark-Setup** from the [latest release](https://github.com/myfriend20248-prog/spark/releases/latest) and open it.
-2. Windows may say it protected your PC, because Spark is not signed with a paid certificate. Choose **More info**, then **Run anyway**.
+1. Download **Spark-Setup** from the [latest release](https://github.com/myfriend20248-prog/spark/releases/latest).
+2. Close Spark if it’s running. Check the installer’s SHA-256 against the release notes before opening it. Windows may show a warning because the installer is unsigned.
 3. Press **Install**. Spark is added to the Start menu and opens.
 
 The setup offers to show Spark as one app in Task Manager. That adds Spark's own certificate to your PC, so Windows asks for permission. It also lets Windows close Spark's data folder to other programs. Spark works without it too.
@@ -45,9 +45,7 @@ Rather not install? Take the **zip** and open `Spark.exe`. That copy does not up
 
 ## Updates
 
-An installed Spark looks here once an hour, fetches a new version quietly and checks its signature before it uses it. **Update ready** then appears by your tabs: press **Restart**, or simply go on, and it is there the next time you open Spark. To be asked first, turn off *Install updates on its own* in Settings › About.
-
-Versions before 1.8.0 cannot do this yet. Run the newest setup once, and your tabs, history and passwords stay.
+While this repository is private, Spark cannot fetch updates automatically. Sign in to GitHub with an account that has access, download the [latest installer](https://github.com/myfriend20248-prog/spark/releases/latest), close Spark and run the installer. Your tabs, history and passwords stay on this PC.
 
 ## Your data
 
@@ -65,10 +63,24 @@ Windows Settings › Apps › Spark › Uninstall. Your data stays unless you ti
 
 **Is there a Mac or Linux version?** Not of this one.
 
-**How do I check a download?** Each release lists the SHA-256 of its setup. In a terminal: `certutil -hashfile Spark-Setup-1.8.0.exe SHA256`.
+**How do I check a download?** In PowerShell, run `Get-FileHash .\Spark-Setup-1.13.0.exe -Algorithm SHA256` in the download folder. Compare the result with the SHA-256 listed for that file in its release notes.
 
-## Thanks and licence
+## Licence
 
-Spark for Windows is based on [Search](https://github.com/driceroland/Search) for macOS by Office Commun, and is under the [MIT licence](LICENSE). It includes the [Public Suffix List](https://publicsuffix.org) (MPL 2.0); the zip lists everyone else whose work is in it. This page holds the downloads, not the source code.
+Spark for Windows is available under the [MIT licence](LICENSE). It includes the [Public Suffix List](https://publicsuffix.org) (MPL 2.0). The portable ZIP lists the other projects Spark uses. This repository hosts downloads and release notes.
 
 Spark is not connected with other products of the same name.
+
+---
+
+<p align="center">
+  <a href="https://github.com/driceroland/Search"><img src="pictures/thanks-search.png" width="1000" alt="Thank you, Search by Office Commun"></a>
+</p>
+
+<p align="center">
+  <strong>Spark for Windows is based on <a href="https://github.com/driceroland/Search">Search</a>, the macOS browser by Office Commun.</strong><br>
+  The single address field, the column of tabs and the space they leave for the page all started with Search.<br>
+  Thank you to Office Commun and the Search contributors for sharing the original under the MIT licence.
+</p>
+
+<h2 align="center"><a href="https://github.com/driceroland/Search">Explore Search on GitHub ↗</a></h2>
